@@ -415,10 +415,10 @@ $$\text{CF}(\gamma_B) = \sum_{i=1}^{4} w_{\text{step}_i} = w_{\text{meeting}} + 
 <li><strong>Dimensional weight divergence</strong>: Carlos may weight $d_1$ (survival) above all other dimensions. Rosa may have weighted $d_7$ (dignity) equally with $d_1$.</li>
 <li><strong>Goal region divergence</strong>: Carlos&rsquo;s goal region $G_{\text{proxy}} = \{\text{alive}\}$. Rosa&rsquo;s goal region might have been $G_{\text{patient}} = \{\text{alive and able to garden, cook, and visit grandchildren}\}$.</li>
 </ul>
-<p><strong>Theorem 9.1 (Proxy Pathfinding Divergence).</strong> <em>Let $h_{\text{proxy}}$ and $h_{\text{patient}}$ be the heuristic functions of the proxy and the patient, respectively. The divergence between the proxy-computed geodesic and the patient&rsquo;s true geodesic is bounded by:</em></p>
+<p><strong>Conjecture 9.1 (Proxy Pathfinding Divergence).</strong> [Conjecture; earlier text stated it as a theorem. No proof is given: the constant $K$, the curvature of a simplicial complex and the distance between two paths are not defined in this volume, and the second sentence, that no calibration procedure can guarantee the bound without direct knowledge of $h_{\text{patient}}$, is not argued.] <em>Let $h_{\text{proxy}}$ and $h_{\text{patient}}$ be the heuristic functions of the proxy and the patient, respectively. The divergence between the proxy-computed geodesic and the patient&rsquo;s true geodesic is bounded by:</em></p>
 <p>$$\|\gamma^*_{\text{proxy}} - \gamma^*_{\text{patient}}\| \leq K \cdot \|h_{\text{proxy}} - h_{\text{patient}}\|_{\infty}$$</p>
 <p><em>where $K$ depends on the curvature of the clinical decision complex. No calibration procedure can guarantee $\|h_{\text{proxy}} - h_{\text{patient}}\|_{\infty} &lt; \epsilon$ without direct knowledge of $h_{\text{patient}}$, which is unavailable when the patient lacks capacity.</em></p>
-<p>The theorem states a structural limitation: proxy pathfinding is fundamentally uncertain. The proxy is navigating with someone else&rsquo;s map, and the map may be wrong.<sup id="fnref:2"><a class="footnote-ref" href="#fn:2">2</a></sup></p>
+<p>The conjecture states a structural limitation: proxy pathfinding is fundamentally uncertain. The proxy is navigating with someone else&rsquo;s map, and the map may be wrong.<sup id="fnref:2"><a class="footnote-ref" href="#fn:2">2</a></sup></p>
 <h3 id="the-clinical-geodesic-for-proxy-decisions">The Clinical Geodesic for Proxy Decisions</h3>
 <p>The geodesic for this case is not &ldquo;continue everything&rdquo; (Carlos&rsquo;s immediate request) or &ldquo;withdraw immediately&rdquo; (the scalar utilitarian answer). It is a calibration process — an attempt to improve $h_{\text{proxy}}$ before major decisions are made:</p>
 <p><strong>Step 1: Elicit Rosa&rsquo;s values indirectly.</strong> Ask Carlos not &ldquo;What do you want?&rdquo; but &ldquo;Tell me about Rosa. What does she enjoy? What makes her life worth living? Has she ever talked about what she&rsquo;d want in a situation like this?&rdquo; Each answer provides partial information about $h_{\text{patient}}$, narrowing the divergence $\|h_{\text{proxy}} - h_{\text{patient}}\|$.</p>
@@ -515,7 +515,7 @@ $$\text{CF}(\gamma_B) = \sum_{i=1}^{4} w_{\text{step}_i} = w_{\text{meeting}} + 
 </tr>
 <tr>
 <td>4: Proxy decision</td>
-<td>Proxy pathfinding divergence</td>
+<td>Proxy pathfinding divergence (Conjecture 9.1)</td>
 <td>No calibration guarantees proxy-patient alignment</td>
 </tr>
 <tr>
@@ -568,7 +568,7 @@ $$\text{CF}(\gamma_B) = \sum_{i=1}^{4} w_{\text{step}_i} = w_{\text{meeting}} + 
 <p>The actual clinical management of Jehovah&rsquo;s Witness patients is well-established and broadly consistent with the geodesic analysis presented here. Guidelines from the American College of Surgeons (2019) and the British Journal of Anaesthesia (2020) recommend respecting the refusal and aggressively pursuing bloodless surgical techniques.&#160;<a class="footnote-backref" href="#fnref:1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
 </li>
 <li id="fn:2">
-<p>The proxy asymmetry problem is distinct from the well-known surrogate accuracy literature (Shalowitz et al., 2006), which is cited for the finding that surrogates predict patient preferences with approximately 68% accuracy. The geometric framework explains <em>why</em> surrogate accuracy has a structural ceiling: the proxy is pathfinding with a different heuristic, and no calibration procedure can guarantee convergence without direct access to the patient&rsquo;s heuristic function.&#160;<a class="footnote-backref" href="#fnref:2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+<p>The proxy asymmetry problem is distinct from the well-known surrogate accuracy literature (Shalowitz et al., 2006), which is cited for the finding that surrogates predict patient preferences with approximately 68% accuracy. The geometric framework explains <em>why</em> surrogate accuracy has a structural ceiling: the proxy is pathfinding with a different heuristic, and, if Conjecture 9.1 holds, no calibration procedure can guarantee convergence without direct access to the patient&rsquo;s heuristic function.&#160;<a class="footnote-backref" href="#fnref:2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
 </li>
 <li id="fn:3">
 <p>The identity-alteration consent paradox has been discussed extensively in the neuroethics literature (Glannon, 2016; Focquaert and Schermer, 2015) but without the formal apparatus to make the paradox precise. The geometric framework&rsquo;s contribution is not the observation that identity-altering interventions raise consent problems — that observation is well-established — but the mathematical characterization of <em>why</em> the consent apparatus fails in these cases: the gauge-invariance test cannot operate across a heuristic discontinuity.&#160;<a class="footnote-backref" href="#fnref:3" title="Jump back to footnote 3 in the text">&#8617;</a></p>

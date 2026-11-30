@@ -259,7 +259,7 @@ def clinical_astar(
         'above_critical': cumulative &gt; MI_CRITICAL,
     }
 </code></pre>
-<p>The Moral Injury Accumulation Theorem (Theorem 13.1) is visible in the code: <code>cumulative</code> is monotonically non-decreasing (each <code>delta_mi &gt;= 0</code>), the <code>above_critical</code> flag marks irreversible heuristic damage, and the computation is independent of burnout metrics.</p>
+<p>The Moral Injury Accumulation Theorem (Theorem 13.1) is visible in the code: <code>cumulative</code> is monotonically non-decreasing (each <code>delta_mi &gt;= 0</code>). The <code>above_critical</code> flag marks the threshold above which Conjecture 13.1 states that the heuristic damage is irreversible, and the computation takes no burnout metric as input.</p>
 <h3 id="b31-the-moral-injury-index-for-policy-evaluation">B.3.1 The Moral Injury Index for Policy Evaluation</h3>
 <pre><code class="language-python">def moral_injury_index(
     policy: callable,
