@@ -339,11 +339,11 @@ The framework suggests the general strategy: identify the dimensions contributin
 
 ---
 
-## 12.9 Sarah's Bond Index
+## 12.9 Sarah's Bond Index: An Illustrative Scenario
 
-Sarah presents the illustrative Bond Index results of Section 12.4 to her hospital's ethics committee. The slide reads:
+In this illustrative scenario (Sarah is a composite character, and the clinical Bond Index has not been computed from clinical data), Sarah presents the illustrative Bond Index results of Section 12.4 to her hospital's ethics committee. The slide reads:
 
-> **Clinical Bond Index: COVID-19 Triage Protocol**
+> **Clinical Bond Index: COVID-19 Triage Protocol (illustrative values, Section 12.4)**
 > - White patients: BI = 3.2 (reference)
 > - Black patients: BI = 7.4 (DR = 2.31)
 > - Hispanic patients: BI = 5.1 (DR = 1.59)
@@ -359,7 +359,7 @@ Sarah pauses. She has thought about this question carefully.
 
 "It is structural injustice," Sarah says. "The Bond Index measures it. The question is whether we want to reduce it."
 
-The committee authorizes a pilot program: culturally concordant triage communication for high-BI populations, with quarterly Bond Index measurement to track impact. It is a small step. It is also the first time structural injustice has been a number on the committee's agenda rather than a topic of philosophical debate.
+The committee authorizes a pilot program: culturally concordant triage communication for high-BI populations, with quarterly Bond Index measurement to track impact. It is a small step. In the scenario, it is also the first time structural injustice has been a number on the committee's agenda rather than a topic of philosophical debate.
 
 Sarah knows the limits of the tool. The Bond Index cannot undo Tuskegee. It cannot eliminate residential segregation. It cannot make the healthcare system trustworthy for populations it has betrayed. What it can do is make the cost of that betrayal visible, measurable, and — to the extent that institutional policy is within the committee's control — reducible.
 
@@ -369,7 +369,7 @@ The manifold exists whether the committee acknowledges it or not. The patients a
 
 ## Chapter Summary
 
-The clinical Bond Index $\text{BI}(P, S) = \mathbb{E}[\text{CF}(\gamma_P^*) - \text{CF}(\gamma_{\mathcal{C}}^*)]$ quantifies the expected deviation between the policy-mandated clinical path and the clinical geodesic for a patient population. The Bond Index detects structural healthcare injustice — racial disparities, disability discrimination, age discrimination — by measuring the differential manifold cost that institutional policies impose on different populations. The index is not a subjective judgment: it is computed from measurable quantities (edge weights from clinical data, boundary penalties from clinician surveys, attribute vectors from validated instruments) and produces specific numerical values that can be tracked over time and compared across institutions. A case study of a COVID-19 triage protocol demonstrates the Bond Index in action, revealing a 2.31x disparity ratio between Black and white patients driven primarily by the trust dimension ($d_5$). The Bond Index diagnoses structural injustice and quantifies its magnitude; the design of remedies requires clinical expertise, community engagement, and institutional will that the mathematics can inform but cannot replace.
+The clinical Bond Index $\text{BI}(P, S) = \mathbb{E}[\text{CF}(\gamma_P^*) - \text{CF}(\gamma_{\mathcal{C}}^*)]$ quantifies the expected deviation between the policy-mandated clinical path and the clinical geodesic for a patient population. The Bond Index detects structural healthcare injustice — racial disparities, disability discrimination, age discrimination — by measuring the differential manifold cost that institutional policies impose on different populations. The index is not a subjective judgment: it is computed from measurable quantities (edge weights from clinical data, boundary penalties from clinician surveys, attribute vectors from validated instruments) and produces specific numerical values that can be tracked over time and compared across institutions. A hypothetical case study of a COVID-19 triage protocol, with invented numbers (Section 12.4), illustrates the Bond Index in action: in it, a 2.31x disparity ratio between Black and white patients is driven primarily by the trust dimension ($d_5$). The Bond Index diagnoses structural injustice and quantifies its magnitude; the design of remedies requires clinical expertise, community engagement, and institutional will that the mathematics can inform but cannot replace.
 
 ---
 

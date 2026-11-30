@@ -4,7 +4,7 @@
 
 ---
 
-The Moral Injury Accumulation Theorem (Chapter 13) states that moral injury is cumulative, irreversible above threshold, and structurally distinct from burnout. This is honest but not hopeless. The theorem also implies that moral injury is prospectively predictable — the Moral Injury Index can estimate a policy's moral injury burden before implementation — and that institutional design can reduce the frequency and severity of forced boundary crossings. The question is not whether moral injury can be eliminated (it cannot — clinical medicine necessarily involves boundary crossings) but whether institutions can be designed so that $\text{MI}(T) < \text{MI}_{\text{crit}}$ for the clinicians who work within them.
+The Moral Injury Accumulation Theorem (Theorem 13.1) states that moral injury is cumulative, and Conjecture 13.1 (Chapter 13), which is not proved, that it is irreversible above threshold and structurally distinct from burnout. This is honest but not hopeless. The theorem also implies that moral injury is prospectively predictable — the Moral Injury Index can estimate a policy's moral injury burden before implementation — and that institutional design can reduce the frequency and severity of forced boundary crossings. The question is not whether moral injury can be eliminated (it cannot — clinical medicine necessarily involves boundary crossings) but whether institutions can be designed so that $\text{MI}(T) < \text{MI}_{\text{crit}}$ for the clinicians who work within them.
 
 This chapter addresses institutional design, ethics support, and individual resilience through the geometric lens. If moral injury is $h(n)$-damage, then prevention is $h(n)$-protection, and the tools of protection must target the specific mechanisms of damage: forced boundary crossing, heuristic inflation, heuristic deflation, and the accumulation of boundary-crossing residue.
 
@@ -262,9 +262,9 @@ The framework suggests that institutional moral culture can be measured by proxy
 
 ### What Cannot Be Undone
 
-The Moral Injury Accumulation Theorem states that MI is irreversible above $\text{MI}_{\text{crit}}$. The framework is honest about this: some moral injuries cannot be undone.
+Conjecture 13.1 (Chapter 13) states that MI is irreversible above $\text{MI}_{\text{crit}}$. If it holds, some moral injuries cannot be undone.
 
-A clinician who has crossed the abandonment boundary forty-seven times during a pandemic — who has told forty-seven patients or families that a life-saving resource is not available — carries a permanently altered $\beta_{\text{abandon}}$. No debrief, no ethics consultation, no resilience training can restore the pre-pandemic heuristic. The boundary has been crossed too many times. The heuristic has been permanently rewritten.
+On the conjecture, a clinician who has crossed the abandonment boundary forty-seven times during a pandemic — who has told forty-seven patients or families that a life-saving resource is not available — carries a permanently altered $\beta_{\text{abandon}}$. No debrief, no ethics consultation, no resilience training can restore the pre-pandemic heuristic. The boundary has been crossed too many times. The heuristic has been permanently rewritten.
 
 This is not a failure of the framework. It is a prediction of the framework — a prediction that should inform institutional design. If the framework is correct, the primary institutional objective is *prevention* (keeping $\text{MI}(T) < \text{MI}_{\text{crit}}$), not *cure* (restoring damaged heuristics). The emphasis on prevention is not pessimistic; it is realistic.
 

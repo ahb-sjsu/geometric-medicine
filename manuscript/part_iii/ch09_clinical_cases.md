@@ -279,13 +279,13 @@ The challenge is that $h_{\text{proxy}}$ and $h_{\text{patient}}$ may diverge ar
 - **Dimensional weight divergence**: Carlos may weight $d_1$ (survival) above all other dimensions. Rosa may have weighted $d_7$ (dignity) equally with $d_1$.
 - **Goal region divergence**: Carlos's goal region $G_{\text{proxy}} = \{\text{alive}\}$. Rosa's goal region might have been $G_{\text{patient}} = \{\text{alive and able to garden, cook, and visit grandchildren}\}$.
 
-**Theorem 9.1 (Proxy Pathfinding Divergence).** *Let $h_{\text{proxy}}$ and $h_{\text{patient}}$ be the heuristic functions of the proxy and the patient, respectively. The divergence between the proxy-computed geodesic and the patient's true geodesic is bounded by:*
+**Conjecture 9.1 (Proxy Pathfinding Divergence).** [Conjecture; earlier text stated it as a theorem. No proof is given: the constant $K$, the curvature of a simplicial complex and the distance between two paths are not defined in this volume, and the second sentence, that no calibration procedure can guarantee the bound without direct knowledge of $h_{\text{patient}}$, is not argued.] *Let $h_{\text{proxy}}$ and $h_{\text{patient}}$ be the heuristic functions of the proxy and the patient, respectively. The divergence between the proxy-computed geodesic and the patient's true geodesic is bounded by:*
 
 $$\|\gamma^*_{\text{proxy}} - \gamma^*_{\text{patient}}\| \leq K \cdot \|h_{\text{proxy}} - h_{\text{patient}}\|_{\infty}$$
 
 *where $K$ depends on the curvature of the clinical decision complex. No calibration procedure can guarantee $\|h_{\text{proxy}} - h_{\text{patient}}\|_{\infty} < \epsilon$ without direct knowledge of $h_{\text{patient}}$, which is unavailable when the patient lacks capacity.*
 
-The theorem states a structural limitation: proxy pathfinding is fundamentally uncertain. The proxy is navigating with someone else's map, and the map may be wrong.[^2]
+The conjecture states a structural limitation: proxy pathfinding is fundamentally uncertain. The proxy is navigating with someone else's map, and the map may be wrong.[^2]
 
 ### The Clinical Geodesic for Proxy Decisions
 
@@ -405,7 +405,7 @@ She begins to understand the ninth dimension ($d_9$: epistemic status) as includ
 | 1: Jehovah's Witness | Sacred-value boundary ($\beta = \infty$) | The boundary makes the "worse" outcome the geodesic |
 | 2: Life support withdrawal | Process path optimization | The path matters, not just the endpoint |
 | 3: Involuntary treatment | Heuristic override | Miscalibrated $h_{\text{patient}}$ justifies constraint |
-| 4: Proxy decision | Proxy pathfinding divergence | No calibration guarantees proxy-patient alignment |
+| 4: Proxy decision | Proxy pathfinding divergence (Conjecture 9.1) | No calibration guarantees proxy-patient alignment |
 | 5: DBS and identity | Temporal proxy asymmetry | The consenting self ≠ the experiencing self |
 
 ### The Methodological Lesson
@@ -467,6 +467,6 @@ The five structural features revealed by the cases — sacred-value boundaries, 
 
 [^1]: The actual clinical management of Jehovah's Witness patients is well-established and broadly consistent with the geodesic analysis presented here. Guidelines from the American College of Surgeons (2019) and the British Journal of Anaesthesia (2020) recommend respecting the refusal and aggressively pursuing bloodless surgical techniques.
 
-[^2]: The proxy asymmetry problem is distinct from the well-known surrogate accuracy literature (Shalowitz et al., 2006), which is cited for the finding that surrogates predict patient preferences with approximately 68% accuracy. The geometric framework explains *why* surrogate accuracy has a structural ceiling: the proxy is pathfinding with a different heuristic, and no calibration procedure can guarantee convergence without direct access to the patient's heuristic function.
+[^2]: The proxy asymmetry problem is distinct from the well-known surrogate accuracy literature (Shalowitz et al., 2006), which is cited for the finding that surrogates predict patient preferences with approximately 68% accuracy. The geometric framework explains *why* surrogate accuracy has a structural ceiling: the proxy is pathfinding with a different heuristic, and, if Conjecture 9.1 holds, no calibration procedure can guarantee convergence without direct access to the patient's heuristic function.
 
 [^3]: The identity-alteration consent paradox has been discussed extensively in the neuroethics literature (Glannon, 2016; Focquaert and Schermer, 2015) but without the formal apparatus to make the paradox precise. The geometric framework's contribution is not the observation that identity-altering interventions raise consent problems — that observation is well-established — but the mathematical characterization of *why* the consent apparatus fails in these cases: the gauge-invariance test cannot operate across a heuristic discontinuity.

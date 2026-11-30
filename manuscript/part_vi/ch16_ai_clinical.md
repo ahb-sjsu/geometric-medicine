@@ -6,7 +6,7 @@
 
 If clinical reasoning is $A^*$ pathfinding on the nine-dimensional clinical decision complex, and if the clinical geodesic is the minimum-cost path on the full manifold including boundary penalties, then the question of artificial intelligence in clinical medicine is a question about manifold navigation by artificial agents. Can an AI system compute clinical geodesics? Should it? And what structural guarantees can we provide that the AI's pathfinding respects the manifold's boundaries — especially the sacred-value boundaries where $\beta_k = \infty$?
 
-This chapter applies the geometric framework to three intersecting problems: clinical decision support (AI as manifold navigator), algorithmic bias (AI as BIP violator), and the No Escape Theorem (AI as structurally constrained pathfinder). Each problem illuminates a different aspect of the clinical manifold's structure when an artificial agent traverses it.
+This chapter applies the geometric framework to three intersecting problems: clinical decision support (AI as manifold navigator), algorithmic bias (AI as BIP violator), and the clinical No Escape conjecture, Conjecture 16.1 (AI as structurally constrained pathfinder). Each problem illuminates a different aspect of the clinical manifold's structure when an artificial agent traverses it.
 
 ---
 
@@ -120,13 +120,13 @@ This prediction is testable: compare MI scores in units before and after impleme
 
 ---
 
-## 16.4 The No Escape Theorem for Medical AI
+## 16.4 The No Escape Conjecture for Medical AI
 
 ### Statement and Clinical Implications
 
-Theorem 16.1 is an analogue of the No Escape Theorem of *Geometric Ethics*, Theorem 18.1 (Bond, 2026c, Ch. 18), conditional there on four requirements. It borrows the name, not the mechanism, and states for the clinical decision complex that an AI system operating within the geometric ethical framework cannot escape the manifold's structure — specifically, it cannot produce outputs that cross sacred-value boundaries ($\beta_{\text{sacred}} = \infty$), regardless of how the system is optimized.
+Conjecture 16.1 is an analogue of the No Escape Theorem of *Geometric Ethics*, Theorem 18.1 (Bond, 2026c, Ch. 18), conditional there on four requirements. It borrows the name, not the mechanism, and states for the clinical decision complex that an AI system operating within the geometric ethical framework cannot escape the manifold's structure — specifically, it cannot produce outputs that cross sacred-value boundaries ($\beta_{\text{sacred}} = \infty$), regardless of how the system is optimized.
 
-**Theorem 16.1 (No Escape Theorem, Clinical Instantiation).** *A medical AI system constrained by the clinical decision complex $\mathcal{C}$ with sacred-value boundaries ($\beta_{\text{sacred}} = \infty$) cannot produce recommendations that cross those boundaries, regardless of the optimization objective. Specifically:*
+**Conjecture 16.1 (No Escape, Clinical Instantiation).** [Conjecture; earlier text stated it as a theorem. No proof is given. For the model alone it would follow from the infinite penalty of Definition 4.3 if "constrained by the clinical decision complex" meant that the system returns a least-cost path and some path of finite cost exists; the text does not define the phrase or state that assumption. That the constraints cannot be overridden through an AI system's objective function, training data or reward signal is a claim about real systems and is not proved.] *A medical AI system constrained by the clinical decision complex $\mathcal{C}$ with sacred-value boundaries ($\beta_{\text{sacred}} = \infty$) cannot produce recommendations that cross those boundaries, regardless of the optimization objective. Specifically:*
 
 *1. No recommendation of non-consensual experimentation: $\beta_{\text{sacred}}^{\text{experimentation}} = \infty$ prevents any path through non-consensual research, regardless of expected clinical benefit.*
 
@@ -142,7 +142,7 @@ Current approaches to AI safety in medicine rely on scalar guardrails: hard-code
 
 These guardrails are parametric — they depend on the specific rules, filters, and oversight procedures that the system designers choose. They can be bypassed by novel inputs, adversarial attacks, or distribution shifts that the designers did not anticipate.
 
-The No Escape Theorem provides structural constraints that are independent of the specific parameters. The constraints are encoded in the *manifold* — in the geometry of the decision space — not in the *system*. An AI system constrained by the manifold cannot produce recommendations that cross sacred-value boundaries because such paths have infinite cost on the manifold, not because a specific rule prohibits them.
+Conjecture 16.1 states structural constraints that are independent of the specific parameters. The constraints are encoded in the *manifold* — in the geometry of the decision space — not in the *system*. An AI system constrained by the manifold cannot produce recommendations that cross sacred-value boundaries because such paths have infinite cost on the manifold, not because a specific rule prohibits them.
 
 **Proposition 16.4 (Structural vs. Parametric Safety).** *Structural safety guarantees (manifold constraints) are strictly stronger than parametric safety guarantees (guardrails) in the following sense: a parametric guardrail can be breached by any input that the guardrail was not designed to handle; a structural constraint cannot be breached by any input, because the constraint applies to the geometry of the decision space itself, not to the specific inputs the system encounters.*
 
@@ -248,7 +248,7 @@ This system is computationally feasible — it requires the same data infrastruc
 
 ### Long-Term: Provably Safe Medical AI
 
-The No Escape Theorem suggests a long-term vision: medical AI systems with *provable safety guarantees* — formal proofs that the system cannot produce recommendations crossing sacred-value boundaries. The engineering challenges are substantial, requiring formal specification of the clinical decision complex in a machine-verifiable format and proof-carrying recommendations where each AI output is accompanied by a machine-checked proof that no boundary was crossed. But the mathematical foundation — the No Escape Theorem — provides the theoretical guarantee that such proofs are possible.
+Conjecture 16.1 suggests a long-term vision: medical AI systems with *provable safety guarantees* — formal proofs that the system cannot produce recommendations crossing sacred-value boundaries. The engineering challenges are substantial, requiring formal specification of the clinical decision complex in a machine-verifiable format and proof-carrying recommendations where each AI output is accompanied by a machine-checked proof that no boundary was crossed. But the mathematical foundation — Conjecture 16.1, once it is proved — would provide the theoretical guarantee that such proofs are possible.
 
 ---
 
@@ -292,12 +292,12 @@ The manifold is everywhere. Even the committee that evaluates the AI is pathfind
 
 ## Chapter Summary
 
-If clinical reasoning is $A^*$ pathfinding on the nine-dimensional clinical decision complex, then AI in clinical medicine is artificial pathfinding on the same manifold. Current CDSS operate on $d_1$ alone and are manifold-suboptimal for decisions that activate non-outcome dimensions. Algorithmic bias is a BIP violation — the AI's evaluation depends on patient re-description features (race, zip code, insurance) that should be gauge-invariant — and the Bond Index provides a quantitative measure of algorithmic injustice. Automation of triage decisions does not eliminate moral injury but changes its character: from "I decided" to "I implemented an algorithm I disagree with." The No Escape Theorem provides structural safety guarantees that are stronger than parametric guardrails: an AI system constrained by the clinical decision complex cannot produce recommendations that cross sacred-value boundaries, because such paths have infinite manifold cost. A nine-dimensional audit protocol evaluates medical AI on all nine clinical-moral dimensions, revealing manifold profiles that scalar accuracy scores cannot capture.
+If clinical reasoning is $A^*$ pathfinding on the nine-dimensional clinical decision complex, then AI in clinical medicine is artificial pathfinding on the same manifold. Current CDSS operate on $d_1$ alone and are manifold-suboptimal for decisions that activate non-outcome dimensions. Algorithmic bias is a BIP violation — the AI's evaluation depends on patient re-description features (race, zip code, insurance) that should be gauge-invariant — and the Bond Index provides a quantitative measure of algorithmic injustice. Automation of triage decisions does not eliminate moral injury but changes its character: from "I decided" to "I implemented an algorithm I disagree with." The clinical No Escape conjecture (Conjecture 16.1, not yet proved) states structural safety guarantees that are stronger than parametric guardrails: an AI system constrained by the clinical decision complex cannot produce recommendations that cross sacred-value boundaries, because such paths have infinite manifold cost. A nine-dimensional audit protocol evaluates medical AI on all nine clinical-moral dimensions, revealing manifold profiles that scalar accuracy scores cannot capture.
 
 ---
 
 [^1]: The Obermeyer et al. (2019) finding — that a commercial healthcare algorithm systematically underestimated the health needs of Black patients by using healthcare costs as a proxy for healthcare needs — is a paradigmatic example of BIP violation. The algorithm treated a gauge artifact (historical access disparity) as a clinical feature (lower need). The geometric framework identifies this as a specific violation type: confusing a description-dependent quantity (costs incurred under a biased system) with a description-independent quantity (clinical need).
 
-[^2]: The No Escape Theorem's clinical instantiation relies on the correct specification of sacred-value boundaries. If an institution incorrectly sets $\beta_{\text{sacred}} < \infty$ for a boundary that should be infinite (e.g., setting a finite cost for non-consensual experimentation), the structural constraint fails. The institution's responsibility is to specify the boundaries correctly; the theorem's guarantee is that correctly specified boundaries are structurally inescapable.
+[^2]: Conjecture 16.1 relies on the correct specification of sacred-value boundaries. If an institution incorrectly sets $\beta_{\text{sacred}} < \infty$ for a boundary that should be infinite (e.g., setting a finite cost for non-consensual experimentation), the structural constraint fails. The institution's responsibility is to specify the boundaries correctly; the guarantee the conjecture states is that correctly specified boundaries are structurally inescapable.
 
 [^3]: The nine-dimensional AI audit is conceptually related to the "model cards" framework (Mitchell et al., 2019) and the "datasheets for datasets" framework (Gebru et al., 2021), which document AI systems' intended uses, limitations, and biases. The geometric framework adds dimensional structure: instead of a narrative description of limitations, the nine-dimensional audit produces a quantitative manifold profile that enables direct comparison across systems.

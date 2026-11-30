@@ -88,31 +88,31 @@ All three conditions must be present. An institutional mandate that does not cro
 
 ### Statement and Proof
 
-**Theorem 13.1 (Moral Injury Accumulation).** *Moral injury has three structural properties:*
+**Theorem 13.1 (Moral Injury Accumulation).** *Moral injury is cumulative: $\text{MI}(T)$ is monotonically non-decreasing in $T$. Each forced boundary crossing adds to the total; no subsequent event subtracts from it.*
 
-*1. Cumulative: $\text{MI}(T)$ is monotonically non-decreasing in $T$. Each forced boundary crossing adds to the total; no subsequent event subtracts from it.*
+*Proof.* The statement follows from the definition: $\Delta \text{MI}(t) \geq 0$ for all $t$ (the $\max$ function ensures non-negativity), so $\text{MI}(T) = \sum_{t=1}^{T} \Delta \text{MI}(t)$ is a sum of non-negative terms and is therefore non-decreasing. $\square$
 
-*2. Irreversible above threshold: Once $\text{MI}(T) > \text{MI}_{\text{crit}}$ (a clinician-specific critical threshold), the clinician's heuristic function $h(n)$ is permanently altered. Boundary penalties shift (inflation or deflation). Trust in institutional legitimacy ($d_8$) degrades. Professional identity ($d_7$) is damaged.*
+**Conjecture 13.1 (Irreversibility Above Threshold and Independence from Burnout).** [Conjecture; earlier text stated it as a theorem, as parts 2 and 3 of Theorem 13.1. Definition 13.1 defines $\text{MI}(T)$ as a sum of increments and does not model how $h(n)$ changes as the sum grows: $\text{MI}_{\text{crit}}$ is not defined there, and the argument for permanence appeals to the persistence of trauma responses, an empirical claim. Burnout has no definition in the model, so its independence from moral injury is asserted, not derived.] *Moral injury has two further structural properties:*
 
-*3. Structurally distinct from burnout: High MI with low burnout (ethically violating but adequately staffed) and low MI with high burnout (exhausting but ethically supportive) are both possible. The two are independent components of $f(n) = g(n) + h(n)$.*
+*1. Irreversible above threshold: Once $\text{MI}(T) > \text{MI}_{\text{crit}}$ (a clinician-specific critical threshold), the clinician's heuristic function $h(n)$ is permanently altered. Boundary penalties shift (inflation or deflation). Trust in institutional legitimacy ($d_8$) degrades. Professional identity ($d_7$) is damaged.*
 
-*Proof.*
+*2. Structurally distinct from burnout: High MI with low burnout (ethically violating but adequately staffed) and low MI with high burnout (exhausting but ethically supportive) are both possible. The two are independent components of $f(n) = g(n) + h(n)$.*
 
-(1) follows from the definition: $\Delta \text{MI}(t) \geq 0$ for all $t$ (the $\max$ function ensures non-negativity), so $\text{MI}(T) = \sum_{t=1}^{T} \Delta \text{MI}(t)$ is a sum of non-negative terms and is therefore non-decreasing.
+*Sketch.*
 
-(2) follows from the manifold-damage interpretation of forced boundary crossing. A moral boundary that has been crossed involuntarily is not the same boundary afterward — it has been altered by the crossing. The alteration takes one of two forms (Section 13.4): hypervigilance (the boundary penalty increases) or moral numbing (the boundary penalty decreases). Both are permanent changes to $h(n)$ that alter the clinician's future pathfinding on the manifold. The permanence follows from the same mechanism that makes trauma responses persistent: the heuristic function is shaped by experience, and experiences of forced boundary crossing are not erased by subsequent experiences of boundary respect.
+(1) follows from the manifold-damage interpretation of forced boundary crossing. A moral boundary that has been crossed involuntarily is not the same boundary afterward — it has been altered by the crossing. The alteration takes one of two forms (Section 13.4): hypervigilance (the boundary penalty increases) or moral numbing (the boundary penalty decreases). Both are permanent changes to $h(n)$ that alter the clinician's future pathfinding on the manifold. The permanence follows from the same mechanism that makes trauma responses persistent: the heuristic function is shaped by experience, and experiences of forced boundary crossing are not erased by subsequent experiences of boundary respect.
 
 The critical threshold $\text{MI}_{\text{crit}}$ is the point beyond which the heuristic damage is self-reinforcing: altered boundary penalties cause the clinician to navigate the manifold differently, which exposes them to different boundary crossings, which further alters the penalties. Below $\text{MI}_{\text{crit}}$, the clinician can compensate for altered penalties through conscious recalibration (ethics consultations, reflection, peer support). Above $\text{MI}_{\text{crit}}$, the alteration is too extensive for conscious compensation to fully correct.
 
-(3) follows from the structural independence of $g(n)$ and $h(n)$. Burnout degrades $g(n)$ — the clinician's capacity to compute accumulated clinical cost (cognitive exhaustion, emotional depletion). Moral injury damages $h(n)$ — the clinician's moral-heuristic estimate (boundary penalty alteration, trust erosion). A clinician can have high $g(n)$ capacity (well-rested, adequately staffed) and damaged $h(n)$ (forced to implement morally repugnant policies). Conversely, a clinician can have depleted $g(n)$ (exhausted by overwork) and intact $h(n)$ (the work is exhausting but morally unproblematic). $\square$
+(2) follows from the structural independence of $g(n)$ and $h(n)$. Burnout degrades $g(n)$ — the clinician's capacity to compute accumulated clinical cost (cognitive exhaustion, emotional depletion). Moral injury damages $h(n)$ — the clinician's moral-heuristic estimate (boundary penalty alteration, trust erosion). A clinician can have high $g(n)$ capacity (well-rested, adequately staffed) and damaged $h(n)$ (forced to implement morally repugnant policies). Conversely, a clinician can have depleted $g(n)$ (exhausted by overwork) and intact $h(n)$ (the work is exhausting but morally unproblematic).
 
 ### Implications of the Theorem
 
-The accumulation theorem has four practical implications:
+The accumulation theorem and Conjecture 13.1 have four practical implications:
 
 **Implication 1: Moral injury is prospectively predictable.** Because $\text{MI}(T)$ is a cumulative sum of individual boundary-crossing increments, it can be estimated prospectively. Given a policy $P$ and a clinician population with known $\beta_k$ distributions, the expected moral injury can be computed before the policy is implemented.
 
-**Implication 2: Prevention is more effective than treatment.** Because MI is irreversible above $\text{MI}_{\text{crit}}$, the primary institutional strategy should be prevention — keeping $\text{MI}(T) < \text{MI}_{\text{crit}}$ — rather than treatment of clinicians who have exceeded the threshold.
+**Implication 2: Prevention is more effective than treatment.** If MI is irreversible above $\text{MI}_{\text{crit}}$ (Conjecture 13.1), the primary institutional strategy should be prevention — keeping $\text{MI}(T) < \text{MI}_{\text{crit}}$ — rather than treatment of clinicians who have exceeded the threshold.
 
 **Implication 3: Frequency counts as well as severity.** A clinician who makes one profoundly morally costly decision ($\Delta \text{MI} = 50$) accumulates less moral injury than a clinician who makes fifty moderately morally costly decisions ($50 \times \Delta \text{MI} = 50 \times 5 = 250$). Because the increments add, the slow accumulation of moderate boundary crossings can be more damaging than the acute impact of a single dramatic crossing. The sum does not by itself weigh frequency above severity: fifty crossings of 5 and one crossing of 250 accumulate the same total.
 
@@ -250,7 +250,7 @@ The vector representation reveals that "moral injury" is not a single construct 
 
 ### What Determines the Critical Threshold?
 
-The Moral Injury Accumulation Theorem states that $h(n)$ alteration is irreversible above a clinician-specific critical threshold $\text{MI}_{\text{crit}}$. Below this threshold, the clinician can compensate for altered $\beta_k$ through conscious recalibration. Above it, the alteration is self-reinforcing and permanent.
+Conjecture 13.1 states that $h(n)$ alteration is irreversible above a clinician-specific critical threshold $\text{MI}_{\text{crit}}$. Below this threshold, the clinician can compensate for altered $\beta_k$ through conscious recalibration. Above it, the alteration is self-reinforcing and permanent.
 
 But what determines $\text{MI}_{\text{crit}}$? The framework identifies three contributing factors:
 
@@ -343,13 +343,13 @@ She does not know which is worse: the version of herself that flinched at every 
 
 Sarah's cumulative moral injury $\text{MI}(T)$ has exceeded her critical threshold $\text{MI}_{\text{crit}}$. She knows this not because she has computed it but because she recognizes the symptoms: altered boundary penalties, reduced institutional trust, compromised professional identity. She is functioning — she continues to make competent clinical decisions — but she is functioning with permanently altered heuristics.
 
-The question for Part V of this book is not whether moral injury can be eliminated — the Accumulation Theorem says it cannot, above threshold. The question is whether institutions can be designed to keep $\text{MI}(T) < \text{MI}_{\text{crit}}$ — to prevent the damage before it becomes irreversible. That is the subject of Chapter 15.
+The question for Part V of this book is not whether moral injury can be eliminated — Conjecture 13.1 says it cannot, above threshold. The question is whether institutions can be designed to keep $\text{MI}(T) < \text{MI}_{\text{crit}}$ — to prevent the damage before it becomes irreversible. That is the subject of Chapter 15.
 
 ---
 
 ## Chapter Summary
 
-Moral injury is mathematically characterized as the cumulative cost of forced boundary crossings on the clinical decision complex — structurally distinct from burnout ($g(n)$-depletion) as $h(n)$-damage to the clinician's moral heuristic function. The Moral Injury Accumulation Theorem establishes three properties: moral injury is cumulative (monotonically non-decreasing), irreversible above a critical threshold (permanently altering the heuristic), and structurally dissociable from burnout (high MI with low burnout and low MI with high burnout are both possible). Forced boundary crossing produces two opposite damage modes — hypervigilance (inflated boundary penalties causing risk-aversion) and moral numbing (deflated boundary penalties causing desensitization) — both of which degrade clinical decision quality. The Moral Injury Index $\text{MI}(P)$ enables prospective estimation of a policy's moral injury before implementation, transforming moral injury from an unavoidable tragedy into a manageable institutional risk. The moral injury vector $\vec{\text{MI}}(T)$ captures the boundary-specific profile of damage, revealing that "moral injury" is not a single construct but a multi-dimensional pattern requiring setting-specific assessment and intervention.
+Moral injury is mathematically characterized as the cumulative cost of forced boundary crossings on the clinical decision complex — structurally distinct from burnout ($g(n)$-depletion) as $h(n)$-damage to the clinician's moral heuristic function. The Moral Injury Accumulation Theorem establishes that moral injury is cumulative (monotonically non-decreasing). Conjecture 13.1, not proved, adds that it is irreversible above a critical threshold (permanently altering the heuristic) and structurally dissociable from burnout (high MI with low burnout and low MI with high burnout are both possible). Forced boundary crossing produces two opposite damage modes — hypervigilance (inflated boundary penalties causing risk-aversion) and moral numbing (deflated boundary penalties causing desensitization) — both of which degrade clinical decision quality. The Moral Injury Index $\text{MI}(P)$ enables prospective estimation of a policy's moral injury before implementation, transforming moral injury from an unavoidable tragedy into a manageable institutional risk. The moral injury vector $\vec{\text{MI}}(T)$ captures the boundary-specific profile of damage, revealing that "moral injury" is not a single construct but a multi-dimensional pattern requiring setting-specific assessment and intervention.
 
 ---
 

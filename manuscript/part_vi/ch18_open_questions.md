@@ -4,7 +4,7 @@
 
 ---
 
-The preceding seventeen chapters have constructed a geometric framework for clinical medicine: the nine-dimensional clinical decision complex, the $A^*$ pathfinding model, the QALY Irrecoverability Theorem, the gauge-invariance formulation of informed consent, the mathematical theory of moral injury, the Divergence Theorem for triage, the clinical Bond Index, and the No Escape Theorem for medical AI. The framework generates falsifiable predictions, connects to existing clinical data through validated instruments, and provides a mathematical vocabulary for the multi-dimensional reasoning that clinicians perform every day.
+The preceding seventeen chapters have constructed a geometric framework for clinical medicine: the nine-dimensional clinical decision complex, the $A^*$ pathfinding model, the QALY Irrecoverability Theorem, the gauge-invariance formulation of informed consent, the mathematical theory of moral injury, the Divergence Theorem for triage, the clinical Bond Index, and the No Escape conjecture for medical AI (Conjecture 16.1). The framework generates falsifiable predictions, connects to existing clinical data through validated instruments, and provides a mathematical vocabulary for the multi-dimensional reasoning that clinicians perform every day.
 
 But the framework is incomplete. Important questions remain unanswered — some because the empirical work has not been done, some because the mathematics is not yet developed, and some because the questions are genuinely open, reaching beyond what any current framework can resolve. This final chapter catalogs those questions honestly, identifies the most promising research directions, and suggests what a complete geometric theory of clinical medicine would look like.
 
@@ -126,11 +126,11 @@ Determining whether the clinical manifold is Riemannian, Finsler, or topological
 
 ---
 
-## 18.5 How Does the No Escape Theorem Constrain Medical AI?
+## 18.5 How Does the No Escape Conjecture Constrain Medical AI?
 
 ### The General Theorem and Its Clinical Specificity
 
-The No Escape Theorem (Chapter 16) states that an AI system constrained by the clinical decision complex cannot produce recommendations that cross sacred-value boundaries. Theorem 16.1 is an analogue of the No Escape Theorem of *Geometric Ethics* (Theorem 18.1, conditional on four requirements). The clinical-specific questions are:
+The clinical No Escape conjecture (Conjecture 16.1, Chapter 16) states that an AI system constrained by the clinical decision complex cannot produce recommendations that cross sacred-value boundaries. Conjecture 16.1 is an analogue of the No Escape Theorem of *Geometric Ethics* (Theorem 18.1, conditional on four requirements). The clinical-specific questions are:
 
 **Question 4: What are the precise sacred-value boundaries for medical AI?**
 
@@ -140,7 +140,7 @@ Candidate: the *opacity boundary* — a constraint that an AI system's recommend
 
 **Question 5: What are the engineering requirements for manifold-constrained AI?**
 
-The No Escape Theorem is a mathematical result about the properties of pathfinding on a manifold with infinite-cost boundaries. Translating this result into engineering requirements for actual AI systems is a separate challenge. What does a manifold-constrained medical AI look like in practice?
+Conjecture 16.1 is a mathematical statement, not yet proved, about the properties of pathfinding on a manifold with infinite-cost boundaries. Translating it into engineering requirements for actual AI systems is a separate challenge. What does a manifold-constrained medical AI look like in practice?
 
 Possibilities include:
 - *Hard-coded boundary constraints* in the AI's reward function — but these are parametric guardrails, not structural constraints, and can be breached by distribution shift.
@@ -149,7 +149,7 @@ Possibilities include:
 
 **Question 6: Can an AI system be provably incapable of crossing sacred-value boundaries?**
 
-This is the strongest possible safety guarantee: not just that the AI is unlikely to cross boundaries, or that it will be caught if it does, but that crossing is *impossible* by the architecture of the system. The No Escape Theorem says this is mathematically possible. Whether it is engineerable is an open question in AI safety.
+This is the strongest possible safety guarantee: not just that the AI is unlikely to cross boundaries, or that it will be caught if it does, but that crossing is *impossible* by the architecture of the system. Conjecture 16.1 says this is mathematically possible; it is not yet proved. Whether it is engineerable is an open question in AI safety.
 
 ---
 
@@ -259,7 +259,7 @@ The mathematics is written. The empirical test remains. Sarah intends to conduct
 
 ## Chapter Summary
 
-The geometric framework for clinical medicine faces seven open questions at the frontier: whether the $9 \times 9$ covariance matrix $\Sigma$ is universal or context-dependent, what conservation law (if any) the medical BIP implies, whether the clinical manifold is Riemannian or requires more exotic geometry, what engineering requirements the No Escape Theorem imposes on medical AI, whether the Moral Injury Index can be validated prospectively, whether nine dimensions are sufficient for clinical medicine, and how cross-cultural variation in the metric should be mapped empirically. Each question is specific, answerable, and connected to a feasible research program. The framework's status is honest: it is a theoretical structure with connections to existing evidence, specific falsifiable predictions, and an empirical program that can validate or refute its claims. The geometry has been written. The measurement awaits.
+The geometric framework for clinical medicine faces seven open questions at the frontier: whether the $9 \times 9$ covariance matrix $\Sigma$ is universal or context-dependent, what conservation law (if any) the medical BIP implies, whether the clinical manifold is Riemannian or requires more exotic geometry, what engineering requirements the No Escape conjecture (Conjecture 16.1) imposes on medical AI, whether the Moral Injury Index can be validated prospectively, whether nine dimensions are sufficient for clinical medicine, and how cross-cultural variation in the metric should be mapped empirically. Each question is specific, answerable, and connected to a feasible research program. The framework's status is honest: it is a theoretical structure with connections to existing evidence, specific falsifiable predictions, and an empirical program that can validate or refute its claims. The geometry has been written. The measurement awaits.
 
 ---
 

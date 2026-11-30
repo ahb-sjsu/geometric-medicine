@@ -30,7 +30,7 @@ $$\gamma^*_{\text{Nash}} = \{\gamma_s^* : \gamma_s^* = \arg\min_{\gamma_s} \text
 
 ### Divergence of Collective and Individual Geodesics
 
-**Theorem 11.1 (Collective-Individual Geodesic Divergence).** *The collective geodesic $\gamma^*_{\text{collective}}$ diverges from the Nash equilibrium $\gamma^*_{\text{Nash}}$ whenever individual vaccination decisions create externalities on $d_6$ (social and relational impact). Specifically:*
+**Conjecture 11.1 (Collective-Individual Geodesic Divergence).** [Conjecture; earlier text stated it as a theorem. No proof is given. Definition 11.1 writes each person's clinical friction $\text{CF}(\gamma_s)$ as a function of that person's path alone and does not say how one person's vaccination enters another's friction, which an externality on $d_6$ requires; the magnitude of divergence in part 2 is not defined.] *The collective geodesic $\gamma^*_{\text{collective}}$ diverges from the Nash equilibrium $\gamma^*_{\text{Nash}}$ whenever individual vaccination decisions create externalities on $d_6$ (social and relational impact). Specifically:*
 
 *1. A healthy young adult with low personal risk ($d_1$ benefit of vaccination is small) and high social contact ($d_6$ benefit of vaccination to others is large) may have an individual geodesic of non-vaccination but a collective-optimal geodesic of vaccination.*
 
@@ -293,26 +293,26 @@ Every allocation policy sits on a frontier between equity ($d_3$) and efficiency
 
 ---
 
-## 11.8 Sarah's Post-Pandemic Committee Work
+## 11.8 Sarah's Post-Pandemic Committee Work: An Illustrative Scenario
 
-Six months after the pandemic surge subsides, Sarah joins a hospital committee tasked with redesigning the organ transplant evaluation process. She brings the nine-dimensional framework.
+In this illustrative scenario (Sarah is a composite character, and no such audit has been run; the Bond Index values below are invented to show what the computation would report), six months after the pandemic surge subsides, Sarah joins a hospital committee tasked with redesigning the organ transplant evaluation process. She brings the nine-dimensional framework.
 
 The existing evaluation uses a modified MELD score supplemented by clinical judgment. Sarah proposes a nine-dimensional audit:
 
 1. She maps the current scoring algorithm onto the nine dimensions and identifies which dimensions receive positive weight, which receive zero weight, and which receive implicit negative weight (e.g., patients with complex social situations are informally deprioritized, assigning negative weight to $d_6$).
 
-2. She discovers that $d_5$ (trust) and $d_7$ (dignity) receive zero weight in the scoring algorithm. Patients from communities with historical medical betrayal — communities where $d_5$ is systematically lower through no fault of the individual — are not penalized explicitly, but the scoring algorithm's failure to account for trust means that post-transplant outcomes are worse for these patients (because lower trust predicts lower adherence), which retrospectively confirms the scoring algorithm's implicit bias.
+2. She discovers that $d_5$ (trust) and $d_7$ (dignity) receive zero weight in the scoring algorithm. Patients from communities with historical medical betrayal — communities where $d_5$ is systematically lower through no fault of the individual — are not penalized explicitly, but the scoring algorithm's failure to account for trust means that post-transplant outcomes are worse for these patients (because lower trust predicts lower adherence), which in the scenario illustrates, after the fact, the scoring algorithm's implicit bias.
 
-3. She computes the clinical Bond Index (Chapter 12) for the transplant program. The result: $\text{BI}(P, S_{\text{Black}}) = 2.3 \times \text{BI}(P, S_{\text{White}})$. Black patients bear more than twice the manifold cost of the allocation process — not because the scoring algorithm is explicitly racist but because it omits the dimensions ($d_5$, $d_7$) on which Black patients' needs are concentrated.
+3. She computes the clinical Bond Index (Chapter 12) for the transplant program. The hypothetical result: $\text{BI}(P, S_{\text{Black}}) = 2.3 \times \text{BI}(P, S_{\text{White}})$. In the scenario, Black patients bear more than twice the manifold cost of the allocation process — not because the scoring algorithm is explicitly racist but because it omits the dimensions ($d_5$, $d_7$) on which Black patients' needs are concentrated.
 
-4. She presents the results to the committee. For the first time, "structural injustice in organ allocation" is a number on a slide, not a claim in a philosophy paper. The committee cannot argue with the mathematics — they can only argue about whether the dimensional weights are correct. And that argument, Sarah notes, is the right argument to be having.
+4. She presents the illustrative results to the committee. In the scenario, for the first time, "structural injustice in organ allocation" is a number on a slide, not a claim in a philosophy paper. The committee cannot argue with the mathematics — they can only argue about whether the dimensional weights are correct. And that argument, Sarah notes, is the right argument to be having.
 
 The committee redesigns the evaluation process. The new process does not lower the bar for any patient group. Instead, it adds two interventions:
 
 - **Pre-transplant trust assessment**: For patients with low $d_5$, assign a patient navigator — a culturally concordant healthcare worker who bridges the trust gap between the patient and the institution.
 - **Post-transplant support scaling**: For patients with low $d_5$ or high $d_6$ complexity, intensify post-transplant follow-up (more frequent check-ins, flexible scheduling, medication management support).
 
-These interventions do not change the allocation algorithm. They change the post-allocation path — reducing total manifold cost by addressing the dimensions that the scoring algorithm ignores. The Bond Index for the revised program: $\text{BI}(P_{\text{new}}, S_{\text{Black}}) = 1.4 \times \text{BI}(P_{\text{new}}, S_{\text{White}})$. Not equal — structural injustice is not eliminated by a committee — but measurably improved.
+These interventions do not change the allocation algorithm. They change the post-allocation path — reducing total manifold cost by addressing the dimensions that the scoring algorithm ignores. The hypothetical Bond Index for the revised program: $\text{BI}(P_{\text{new}}, S_{\text{Black}}) = 1.4 \times \text{BI}(P_{\text{new}}, S_{\text{White}})$. Not equal — structural injustice is not eliminated by a committee — but, in the scenario, lower.
 
 ---
 

@@ -246,7 +246,7 @@ def compute_moral_injury(
     }
 ```
 
-The Moral Injury Accumulation Theorem (Theorem 13.1) is visible in the code: `cumulative` is monotonically non-decreasing (each `delta_mi >= 0`), the `above_critical` flag marks irreversible heuristic damage, and the computation is independent of burnout metrics.
+The Moral Injury Accumulation Theorem (Theorem 13.1) is visible in the code: `cumulative` is monotonically non-decreasing (each `delta_mi >= 0`). The `above_critical` flag marks the threshold above which Conjecture 13.1 states that the heuristic damage is irreversible, and the computation takes no burnout metric as input.
 
 ### B.3.1 The Moral Injury Index for Policy Evaluation
 

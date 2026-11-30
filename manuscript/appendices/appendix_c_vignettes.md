@@ -181,7 +181,7 @@ Over the following weeks, Dr. Chen makes seventeen more triage decisions. Her cu
 - Triage as constrained multi-agent pathfinding (Definition 10.1)
 - Divergence of utilitarian and manifold-optimal triage (Theorem 10.1)
 - QALY discrimination against disabled patients (Corollary 5.1)
-- Moral injury as cumulative, irreversible $h(n)$-damage (Theorem 13.1)
+- Moral injury as cumulative $h(n)$-damage (Theorem 13.1), irreversible above threshold (Conjecture 13.1)
 - The medical BIP: triage must be invariant under patient re-description
 
 ### Discussion Questions
@@ -231,7 +231,7 @@ The AI's triage decision changes when the patient's race field changes --- but c
 - Algorithmic bias as BIP violation (Chapter 16)
 - The clinical Bond Index as a quantitative measure of algorithmic injustice (Chapter 12)
 - AI as a scalar projection: the system was trained on $d_1$ outcomes and inherited the dimensional bias of the training data
-- The No Escape Theorem: an AI constrained by the clinical decision complex cannot produce recommendations that cross sacred-value boundaries
+- The clinical No Escape conjecture (Conjecture 16.1): an AI constrained by the clinical decision complex cannot produce recommendations that cross sacred-value boundaries
 
 ### Discussion Questions
 
